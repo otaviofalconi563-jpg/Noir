@@ -1,0 +1,9 @@
+{
+  "name": "NOIR — Leitor de mangás",
+  "short_name": "NOIR",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#050507",
+  "theme_color": "#050507",
+  "description": "Biblioteca pessoal de mangás, manhwas e manhuas."
+}
